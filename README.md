@@ -1,1 +1,1 @@
-Bypasses basic BIOS image authentication in QFlash !
+          . Bypasses basic BIOS image authentication in QFlash ! .
