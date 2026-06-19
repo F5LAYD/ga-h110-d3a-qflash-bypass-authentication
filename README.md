@@ -3,6 +3,8 @@
 note: Please be careful if you still want to use it, it will 100% work on the Gigabyte board (GA-H110-D3A rev 1.0), but on other boards it may not!
 # What is needed for the script to work?
 I need a working PowerShell and a not too stripped down build of Windows!
+# Why is this necessary?
+If you suddenly made changes to the BIOS image and QFlash does not want to flash it to the SPI flash chip because it does not pass the authentication check.
 # How to use?
 Download the "QFlash am-nom!.cmd" file from the main repository and run it. After that, you'll learn how to use it! Good luck! [Or just click here to download :)](https://github.com/F5LAYD/ga-h110-d3a-qflash-bypass-authentication/raw/main/QFlash%20am-nom!.cmd)
 # Additional usage tips
