@@ -1,4 +1,4 @@
-[www](https://raw.githubusercontent.com/F5LAYD/ga-h110-d3a-qflash-bypass-authentication/refs/heads/main/images%20huh/qflash_logo.png?token=GHSAT0AAAAAAEAMU6J6DHDIC3TXXFPUV5PY2RVFDWQ)
+![Logo](https://github.com/F5LAYD/ga-h110-d3a-qflash-bypass-authentication/blob/main/images%20huh/qflash_logo.png?raw=true)
 # Bypasses basic BIOS image authentication in QFlash ! 
 note: Please be careful if you still want to use it, it will 100% work on the Gigabyte board (GA-H110-D3A rev 1.0), but on other boards it may not!
 # What is needed for the script to work?
