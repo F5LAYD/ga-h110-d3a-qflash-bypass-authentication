@@ -3,6 +3,6 @@ Please be careful if you still want to use it, it will 100% work on the Gigabyte
 # What is needed for the script to work?
 I need a working PowerShell and a not too stripped down build of Windows!
 # How to use?
-Download the "QFlash am-nom!.cmd" file from the main repository and run it. After that, you'll learn how to use it! Good luck! [Or just click here to download :)] (https://github.com/F5LAYD/ga-h110-d3a-qflash-bypass-authentication/raw/main/QFlash%20am-nom!.cmd)
+Download the "QFlash am-nom!.cmd" file from the main repository and run it. After that, you'll learn how to use it! Good luck! [Or just click here to download :)](https://github.com/F5LAYD/ga-h110-d3a-qflash-bypass-authentication/raw/main/QFlash%20am-nom!.cmd)
 # Additional usage tips
 You can simply drag and drop the BIOS image file onto the .cmd file itself and it will automatically grab it
